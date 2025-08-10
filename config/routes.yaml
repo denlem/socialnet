@@ -1,0 +1,48 @@
+api:
+    type: attribute
+    resource: ../src/Api/
+
+### Public Api
+api_public_entity:
+    type: attribute
+    resource: ../src/Api/Entity
+    prefix: /api/entity
+
+#api_public_component:
+#    type: attribute
+#    resource: ../src/Api/Component
+#    prefix: /api/component
+
+api_public_page:
+    type: attribute
+    resource: ../src/Api/AggregatePage
+    prefix: /api/page
+
+admin_page:
+    type: attribute
+    resource: ../src/Controller/Admin
+    prefix: /admin
+
+#security_page:
+#    type: attribute
+#    resource: ../src/Controller/Security
+
+public_page:
+    type: attribute
+    resource: ../src/Controller/Public
+#    prefix: /la
+
+private_page:
+    type: attribute
+    resource: ../src/Controller/Private
+
+#controls_page:
+#    type: attribute
+#    resource: ../src/Controller/Modules
+#    prefix: /controls
+
+#controllers:
+#    resource:
+#        path: ../src/Controller/
+#        namespace: App\Controller
+#    type: attribute

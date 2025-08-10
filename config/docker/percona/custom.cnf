@@ -1,0 +1,20 @@
+[mysqld]
+
+# pmm
+performance_schema=ON
+performance-schema-instrument='statement/%=ON'
+performance-schema-consumer-statements-digest=ON
+innodb_monitor_enable=all
+#query_response_time_stats=ON
+userstat=ON
+slow_query_log=ON
+
+# Slow query
+slow_query_log = 1
+slow_query_log_file = /var/lib/mysql/mysql-slow.log
+#log-queries-not-using-indexes
+log_output=FILE
+long_query_time=0
+log_slow_admin_statements=ON
+log_slow_slave_statements=ON
+log_slow_rate_limit=100

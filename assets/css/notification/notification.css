@@ -1,0 +1,172 @@
+.notifications-content-wrapper {
+    margin-bottom: 80px;
+    margin-right: 24px;
+    max-width: 1000px
+}
+
+@media only screen and (max-width: 991px) {
+    .notifications-content-wrapper {
+        margin-right: 0;
+        padding-top: 24px
+    }
+}
+
+.notifications-title {
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px
+}
+
+.notifications-title__title {
+    color: #16181b;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px;
+    margin: 0;
+    padding: 0
+}
+
+.notifications-title__read-all {
+    color: #0071dc;
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 8px
+}
+
+.notifications-title__read-all:hover {
+    color: #198dfb
+}
+
+.personal-notifications__notification-wrapper {
+    background: #fff;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 3px 8px rgba(0, 42, 81, .08);
+    box-shadow: 0 3px 8px rgba(0, 42, 81, .08);
+    margin-bottom: 12px
+}
+
+.personal-notifications__notification-wrapper_unread {
+    position: relative
+}
+
+.personal-notifications__notification-wrapper_unread .personal-notifications__notification {
+    padding-left: 16px
+}
+
+.personal-notifications__notification-wrapper_unread .personal-notifications__button {
+    color: #0071dc
+}
+
+.personal-notifications__notification-wrapper_unread .personal-notifications__button:hover {
+    color: #198dfb
+}
+
+.personal-notifications__notification-wrapper_unread:before {
+    background-color: #0071dc;
+    content: "";
+    height: calc(100% - 24px);
+    position: absolute;
+    top: 12px;
+    width: 4px
+}
+
+.personal-notifications__notification {
+    display: grid;
+    grid-template-areas:"message button" "date button";
+    grid-template-columns:1fr 210px;
+    padding: 12px
+}
+
+@media only screen and (max-width: 543px) {
+    .personal-notifications__notification {
+        grid-template-columns:calc(100% + 12px) 100%;
+        overflow-x: auto;
+        scroll-snap-align: end;
+        -ms-scroll-snap-type: x mandatory;
+        scroll-snap-type: x mandatory
+    }
+
+    .personal-notifications__notification::-webkit-scrollbar {
+        height: 0;
+        width: 0
+    }
+}
+
+.personal-notifications__message {
+    color: #96989a;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    grid-area: message;
+    line-height: 24px;
+    margin: 0 0 8px;
+    padding: 0 12px 0 0
+}
+
+.personal-notifications__message-link {
+    color: #16181b;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    margin: 0;
+    padding: 0
+}
+
+.personal-notifications__message-link:hover {
+    text-decoration: underline
+}
+
+.personal-notifications__date {
+    color: #96989a;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    grid-area: date;
+    line-height: 20px;
+    margin: 0;
+    padding: 0 12px 0 0
+}
+
+@media only screen and (max-width: 543px) {
+    .personal-notifications__date {
+        scroll-snap-align: end
+    }
+}
+
+.personal-notifications__button-wrapper {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    align-items: center;
+    border-left: 1px solid #e3e3e4;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    grid-area: button;
+    justify-content: center
+}
+
+@media only screen and (max-width: 543px) {
+    .personal-notifications__button-wrapper {
+        border-left: none;
+        scroll-snap-align: start
+    }
+}
+
+.personal-notifications__button {
+    color: #96989a;
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px
+}
+
+.personal-notifications__button:disabled {
+    cursor: default
+}

@@ -1,0 +1,241 @@
+.personal-achievements {
+    grid-column-gap: 38px;
+    grid-row-gap: 48px;
+    -webkit-column-gap: 38px;
+    -moz-column-gap: 38px;
+    column-gap: 38px;
+    display: grid;
+    grid-template-columns:repeat(10, 141px);
+    row-gap: 48px;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content
+}
+
+@media (max-width: 2090px) {
+    .personal-achievements {
+        grid-template-columns:repeat(9, 141px)
+    }
+}
+
+@media (max-width: 1911px) {
+    .personal-achievements {
+        grid-template-columns:repeat(8, 141px)
+    }
+}
+
+@media (max-width: 1732px) {
+    .personal-achievements {
+        grid-template-columns:repeat(7, 141px)
+    }
+}
+
+@media (max-width: 1553px) {
+    .personal-achievements {
+        grid-template-columns:repeat(6, 141px)
+    }
+}
+
+@media (max-width: 1374px) {
+    .personal-achievements {
+        grid-template-columns:repeat(5, 141px)
+    }
+}
+
+@media (max-width: 1195px) {
+    .personal-achievements {
+        -webkit-column-gap: 28px;
+        -moz-column-gap: 28px;
+        column-gap: 28px;
+        grid-template-columns:repeat(4, 141px)
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .personal-achievements {
+        -webkit-column-gap: 38px;
+        -moz-column-gap: 38px;
+        column-gap: 38px;
+        grid-template-columns:repeat(5, 141px)
+    }
+}
+
+@media (max-width: 912px) {
+    .personal-achievements {
+        -webkit-column-gap: 17px;
+        -moz-column-gap: 17px;
+        column-gap: 17px;
+        grid-template-columns:repeat(4, 141px);
+        grid-template-columns:repeat(7, 103px);
+        margin: 0 auto;
+        row-gap: 17px
+    }
+}
+
+@media (max-width: 854px) {
+    .personal-achievements {
+        grid-template-columns:repeat(6, 103px)
+    }
+}
+
+@media (max-width: 741px) {
+    .personal-achievements {
+        grid-template-columns:repeat(5, 103px)
+    }
+}
+
+@media (max-width: 638px) {
+    .personal-achievements {
+        grid-template-columns:repeat(4, 103px)
+    }
+}
+
+@media (max-width: 500px) {
+    .personal-achievements {
+        grid-template-columns:repeat(3, 103px)
+    }
+}
+
+.personal-achievements {
+    grid-template-columns:repeat(5, 141px)
+}
+
+
+.personal-achievement {
+    position: relative
+}
+
+.personal-achievement_done .personal-achievement__img {
+    -webkit-filter: grayscale(0);
+    filter: grayscale(0);
+    opacity: 1
+}
+
+.personal-achievement_done .personal-achievement__title {
+    color: #15a863
+}
+
+.personal-achievement__img {
+    display: block;
+    -webkit-filter: grayscale(1);
+    filter: grayscale(1);
+    height: 128px;
+    margin: 0 auto 12px;
+    opacity: .3;
+    width: 128px
+}
+
+@media (max-width: 912px) {
+    .personal-achievement__img {
+        height: 103px;
+        width: 103px
+    }
+}
+
+.personal-achievement__title {
+    color: #16181b;
+    display: block;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+    width: 100%
+}
+
+/*.personal-content-wrapper {*/
+/*    padding: 24px 24px 100px*/
+/*}*/
+
+@media (max-width: 912px) {
+    .personal-content-wrapper {
+        padding: 24px 16px 0
+    }
+}
+
+h2 {
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 0 24px;
+    max-width: 1745px;
+    padding: 0
+}
+
+@media (max-width: 2090px) {
+    h2 {
+        max-width: 1566px
+    }
+}
+
+@media (max-width: 1911px) {
+    h2 {
+        max-width: 1387px
+    }
+}
+
+@media (max-width: 1732px) {
+    h2 {
+        max-width: 1208px
+    }
+}
+
+@media (max-width: 1553px) {
+    h2 {
+        max-width: 1029px
+    }
+}
+
+@media (max-width: 1374px) {
+    h2 {
+        max-width: 850px
+    }
+}
+
+@media (max-width: 1195px) {
+    h2 {
+        max-width: 642px
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    h2 {
+        max-width: 850px
+    }
+}
+
+@media (max-width: 912px) {
+    h2 {
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 671px;
+        max-width: 816px
+    }
+}
+
+@media (max-width: 854px) {
+    h2 {
+        max-width: 696px
+    }
+}
+
+@media (max-width: 741px) {
+    h2 {
+        max-width: 576px
+    }
+}
+
+@media (max-width: 638px) {
+    h2 {
+        max-width: 456px
+    }
+}
+
+@media (max-width: 500px) {
+    h2 {
+        max-width: 336px
+    }
+}

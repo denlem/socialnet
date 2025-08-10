@@ -1,0 +1,25 @@
+twig:
+    default_path: '%kernel.project_dir%/templates'
+    debug: '%kernel.debug%'
+    strict_variables: '%kernel.debug%'
+    globals:
+#        email: '%email%'
+        facebook: '' #
+        facebook_title: ''
+        instagram: '' #
+        instagram_title: ''
+        vkontakte: '' #
+        vkontakte_title: ''
+        searchid:
+#        logo_url: "%app.logo_url%"
+#        app_scheme: "%env(APP_SCHEME)%"
+#        app_host: "%env(APP_HOST)%"
+        google_analitycs_id: ''
+        yandex_metrika_id: '79300000'
+        tg_bot: 'https://t.me/CelenatorBot'
+    file_name_pattern: '*.twig'
+    paths:
+        '%kernel.project_dir%/templates': ''
+when@test:
+    twig:
+        strict_variables: true
